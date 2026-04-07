@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hola!! 👋
 
-<!--
-**carlamelgar/carlamelgar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy Carla Melgar, estudiante de DAM.
 
-Here are some ideas to get you started:
+## 🚀 Objetivo
+Seguir aprendiendo y mejorar mis habilidades como desarrolladora.
+---
+## 🛠️ Herramientas digitales que estoy aprendiendo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 GitHub → para subir y organizar mis proyectos.
+- 🧠 IntelliJ / Eclipse → para programar en Java.
+- 🗄️ Oracle SQL Developer → para bases de datos.
+- 🌐 Navegador web → para investigar y aprender.
+- 📄 Lenguaje XML → para estructurar datos.
+- 📄 HTML, XMLS, XSLT, DTD.
+
+---
+
+## 📌 Ejemplos de uso
+
+- He utilizado Java para crear programas básicos.
+- He trabajado con SQL para gestionar bases de datos.
+- He trabajado con documentos XML, DTD, XSLT, XMLS.
+- Uso GitHub para organizar mis proyectos.
+
