@@ -1,9 +1,9 @@
 ## Hola!! 👋
-
 Soy Carla Melgar, estudiante de DAM.
 
-## 🚀 Objetivo
+## 🚀 Objetivo:
 Seguir aprendiendo y mejorar mis habilidades como desarrolladora.
+
 ---
 ## 🛠️ Herramientas digitales que estoy aprendiendo
 
